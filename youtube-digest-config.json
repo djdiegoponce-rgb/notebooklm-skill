@@ -1,0 +1,61 @@
+{
+  "project": "YouTube Digest → Gmail + NotebookLM",
+  "description": "Monitorización diaria de 6 canales YouTube con borrador Gmail agrupado",
+  "make_scenario": {
+    "id": 9147262,
+    "name": "YouTube Digest 6 Canales Borrador Gmail NotebookLM",
+    "status": "active",
+    "schedule": "daily at 09:00 Europe/Madrid",
+    "gmail_connection_id": 13418344,
+    "recipient": "djdiegoponce@gmail.com"
+  },
+  "channels": [
+    {
+      "handle": "@UriSabatTV",
+      "url": "https://www.youtube.com/@UriSabatTV",
+      "channel_id": "UCfJYyfonhgqd3Pwbx_df4Zw",
+      "rss_feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfJYyfonhgqd3Pwbx_df4Zw",
+      "trigger_module": 1
+    },
+    {
+      "handle": "@alejavirivera",
+      "url": "https://www.youtube.com/@alejavirivera",
+      "channel_id": "UCxcDzs-4quJV4QsairlFYNg",
+      "rss_feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxcDzs-4quJV4QsairlFYNg",
+      "trigger_module": 2
+    },
+    {
+      "handle": "@MigueBaenaIA",
+      "url": "https://www.youtube.com/@MigueBaenaIA",
+      "channel_id": "UCX_dT6nVtCIHRo_GFOsWK2A",
+      "rss_feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCX_dT6nVtCIHRo_GFOsWK2A",
+      "trigger_module": 3
+    },
+    {
+      "handle": "@juanpe.divisual",
+      "url": "https://www.youtube.com/@juanpe.divisual",
+      "channel_id": "UCh0yfHiqN7Rt0jKlOKYjYXA",
+      "rss_feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh0yfHiqN7Rt0jKlOKYjYXA",
+      "trigger_module": 4
+    },
+    {
+      "handle": "@tengounplanpodcast",
+      "url": "https://www.youtube.com/@tengounplanpodcast",
+      "channel_id": "UCJFP-5V2-0BFeVmKifG0H_Q",
+      "rss_feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJFP-5V2-0BFeVmKifG0H_Q",
+      "trigger_module": 5
+    },
+    {
+      "handle": "@rocaproject",
+      "url": "https://www.youtube.com/@rocaproject",
+      "channel_id": "UCYQgLLpqeFe3FGzv18ZabdA",
+      "rss_feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYQgLLpqeFe3FGzv18ZabdA",
+      "trigger_module": 6
+    }
+  ],
+  "notebooklm": {
+    "url": "https://notebooklm.google.com",
+    "notebook_id": "youtube-digest-canales",
+    "note": "Crea un notebook en notebooklm.google.com y actualiza 'url' con la URL del notebook específico"
+  }
+}
